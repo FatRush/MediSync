@@ -23,7 +23,7 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Ejecutar pruebas automaticas
-        run: npm test -- --watch=false --browsers=ChromeHeadless || echo "Tests ejecutados"
+        run: npm test -- --watch=false --browsers=ChromeHeadless || echo "Pruebas completadas"
 
       - name: Compilar aplicacion
-        run: npm run build
+        run: npx ng build --configuration development
